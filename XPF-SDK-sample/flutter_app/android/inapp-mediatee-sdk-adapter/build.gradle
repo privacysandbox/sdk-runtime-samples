@@ -52,7 +52,7 @@ dependencies {
     // and apps won't compile using its full classpath.
     // Instead, the bundle contains information the SDK's API,
     // and the AGP Plugin used to generate sources and compile the app.
-    debugImplementation project(':runtime-enabled-sdk-bundle')
+    implementation project(':runtime-enabled-sdk-bundle')
     implementation project(':inapp-mediatee-sdk')
 
     implementation libs.androidx.activity.ktx
